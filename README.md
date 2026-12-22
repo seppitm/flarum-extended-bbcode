@@ -56,6 +56,10 @@ Basic, informational, warning, success and error boxes support their original sy
 
 The remaining `cwarning`, `csuccess`, `cerror`, `dnotice`, `dsuccess` and `derror` tags use the same respective C and D formats. The TextFormatter validates the color and URL values.
 
+Alerts and spoilers use the full available post width. The default alert headings and spoiler captions follow the viewer's forum language. Custom headings are kept as entered.
+
+With Flarum Markdown enabled, the standard alerts, spoilers and attribute-style `dnotice`, `dwarning`, `dsuccess` and `derror` also support Markdown content, including lists, links and emphasis. Legacy `acustom`, `bcustom` and comma-style `c…` alerts store their text in attributes, so those formats display plain text. Use a standard or D-format alert for Markdown content.
+
 ## Development
 
 ```bash

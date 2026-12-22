@@ -1,7 +1,7 @@
 // CSS Alerts adapted from: https://codepen.io/rlemon/pen/vmIlC
 
 #aaalertbody {
-  width: 98%;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -9,10 +9,14 @@
   display: block;
   padding: 6px;
   text-align: center;
-  margin: 6px;
+  margin: 6px 0;
   border-radius: 3px;
   border: 1px solid rgb(180, 180, 180);
   background-color: rgb(212, 212, 212);
+
+  > :last-child {
+    margin-bottom: 0;
+  }
 }
 
 .aaalert .aaclose {
@@ -45,6 +49,10 @@
 
 .aaalert.aaerror .aainner, .aaalert.aaerror .aaclose {
   color: rgb(185, 74, 72);
+}
+
+.aaalert.aaerror .aainner > strong:first-child + p {
+  display: inline;
 }
 
 .aaalert.aasuccess .aainner {
@@ -118,10 +126,10 @@
   font-family: Tahoma, Geneva, Arial, sans-serif;
   font-size: 14px;
   padding: 10px 10px 10px 36px;
-  margin: 10px;
+  margin: 10px 0;
 }
 
-.bbalert-box span {
+.bbalert-box > span:first-child {
   font-weight: bold;
   text-transform: uppercase;
 }

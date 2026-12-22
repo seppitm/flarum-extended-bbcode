@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { insertBBCode, shouldShowButton } from '../src/common/toolbar.mjs';
+import { insertBBCode, localizeAlertTitle, shouldShowButton } from '../src/common/toolbar.mjs';
 
 const codes = JSON.parse(readFileSync(new URL('../../resources/bbcodes.json', import.meta.url), 'utf8'));
 const byTag = (tag) => codes.find((code) => code.tag === tag);
@@ -67,4 +67,12 @@ test('single tags do not remove a selected passage', () => {
   const editor = editorWith('keep this', 0, 9);
   insertBBCode(editor, byTag('hr'));
   assert.equal(editor.value, '[hr]keep this');
+});
+
+test('new custom alert titles use the current language without changing the catalog', () => {
+  const translate = (tag) => ({ bwarning: 'Warnung', bnotice: 'Hinweis' })[tag];
+  assert.equal(localizeAlertTitle(byTag('dwarning'), translate).prefix, byTag('dwarning').prefix.replace('Warning', 'Warnung'));
+  assert.equal(localizeAlertTitle(byTag('cnotice'), translate).prefix, byTag('cnotice').prefix.replace('Notice', 'Hinweis'));
+  assert.equal(localizeAlertTitle(byTag('bwarning'), translate), byTag('bwarning'));
+  assert.ok(byTag('dwarning').prefix.includes('Warning'));
 });

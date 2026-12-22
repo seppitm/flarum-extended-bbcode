@@ -19,6 +19,8 @@ return [
     (new Extend\Frontend('admin'))
         ->js(__DIR__.'/js/dist/admin.js'),
     new Extend\Locales(__DIR__.'/resources/locale'),
-    (new Extend\Formatter())->configure(ConfigureFormatter::class),
+    (new Extend\Formatter())
+        ->configure(ConfigureFormatter::class)
+        ->render(TranslateFormatterLabels::class),
     $settings,
 ];

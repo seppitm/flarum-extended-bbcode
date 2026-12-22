@@ -9,6 +9,17 @@ export function shouldShowButton(code, value, editorType) {
   return true;
 }
 
+/** Localize the prefilled title of custom-color alerts when inserting a new tag. */
+export function localizeAlertTitle(code, translate) {
+  const match = code.tag.match(/^[cd](notice|warning|success|error)$/);
+  if (!match) return code;
+
+  const kind = match[1];
+  const original = kind[0].toUpperCase() + kind.slice(1);
+  const title = translate(`b${kind}`).replace(/[",\r\n]/g, ' ');
+  return { ...code, prefix: code.prefix.replace(original, () => title) };
+}
+
 /** Use the public editor driver API, which FoF Rich Text implements as well. */
 export function insertBBCode(editor, code) {
   if (!editor) return;
