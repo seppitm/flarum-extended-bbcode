@@ -1,0 +1,83 @@
+// Original Flarumite Simple Spoilers stylesheet, adapted to Flarum 2 theme variables.
+.flarumite-spoiler {
+  display: block;
+  width: 100%;
+  margin-bottom: 16px;
+
+  // If we have spoilers within spoilers, add border to make it obvious.
+  & > .flarumite-spoiler--content > &[open] {
+    > summary {
+      border: 1px solid #ccc;
+      border-bottom: none;
+    }
+
+    > .flarumite-spoiler--content {
+      border: 1px solid #ccc;
+      border-top: none;
+      border-bottom-left-radius: var(--border-radius);
+      border-bottom-right-radius: var(--border-radius);
+    }
+
+    [data-theme^=dark] & {
+      > summary, > .flarumite-spoiler--content {
+        border-color: #555;
+      }
+    }
+  }
+
+  summary {
+    cursor: pointer;
+    color: var(--control-color);
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    .Button();
+    display: inline-block;
+    width: 100%;
+    border-bottom: none;
+
+    .flarumite-spoiler--title {
+      .flarumite-spoiler--default-text {
+        display: none;
+      }
+
+      .flarumite-spoiler--custom-text:empty {
+        display: none;
+
+        ~ .flarumite-spoiler--default-text {
+          display: inline;
+        }
+      }
+    }
+
+    .flarumite-spoiler--title-open {
+      display: none;
+    }
+  }
+
+  &[open] > summary {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+    .flarumite-spoiler--title-closed {
+      display: none;
+    }
+
+    .flarumite-spoiler--title-open {
+      display: inline;
+    }
+  }
+
+  .flarumite-spoiler--content {
+    padding: 12px;
+    background: var(--control-bg);
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0, transparent 4px);
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

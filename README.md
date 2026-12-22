@@ -73,4 +73,4 @@ php tests/formatter.php /path/to/flarum/vendor/autoload.php
 
 ## Credits
 
-The legacy syntax is based on BBCode Alerts by RameshDADA, BBExtend by DefenderVex, and Simple Spoilers by Flarumite. Their original MIT license notices are retained in `LICENSE`.
+The legacy syntax and styling come from BBCode Alerts by RameshDADA, BBExtend by DefenderVex, and Simple Spoilers by Flarumite. Their original MIT license notices are retained in `LICENSE`. The original styles use Flarum 2's theme variables and Font Awesome when necessary.

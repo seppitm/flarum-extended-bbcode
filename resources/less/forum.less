@@ -1,86 +1,181 @@
-.ExtendedBBCode-alignRight {
-  text-align: right;
+// CSS Alerts adapted from: https://codepen.io/rlemon/pen/vmIlC
+
+#aaalertbody {
+  width: 98%;
+  margin: 0 auto;
 }
 
-.ExtendedBBCode-justify {
-  text-align: justify;
+.aaalert .aainner {
+  display: block;
+  padding: 6px;
+  text-align: center;
+  margin: 6px;
+  border-radius: 3px;
+  border: 1px solid rgb(180, 180, 180);
+  background-color: rgb(212, 212, 212);
 }
 
-.ExtendedBBCode-rule {
-  border: 0;
-  border-top: 1px solid var(--muted-color);
-  margin: 1em 0;
+.aaalert .aaclose {
+  float: right;
+  margin: 3px 12px 0 0;
+  cursor: pointer;
 }
 
-.ExtendedBBCode-document {
-  margin: 0.75em 0;
+.aaalert .aainner, .aaalert .aaclose {
+  color: rgb(88, 88, 88);
+}
 
-  a {
-    display: inline-block;
-    padding: 0.35em 0.65em;
-    border: 1px solid currentColor;
-    border-radius: var(--border-radius, 4px);
-    overflow-wrap: anywhere;
+.aaalert input {
+  display: none;
+}
+
+.aaalert input:checked ~ * {
+  animation-name: dismiss, hide;
+  animation-duration: 300ms;
+  animation-iteration-count: 1;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  animation-delay: 0s, 100ms;
+}
+
+.aaalert.aaerror .aainner {
+  border: 1px solid rgb(238, 211, 215);
+  background-color: rgb(242, 222, 222);
+}
+
+.aaalert.aaerror .aainner, .aaalert.aaerror .aaclose {
+  color: rgb(185, 74, 72);
+}
+
+.aaalert.aasuccess .aainner {
+  border: 1px solid rgb(214, 233, 198);
+  background-color: rgb(223, 240, 216);
+}
+
+.aaalert.aasuccess .aainner, .aaalert.aasuccess .aaclose {
+  color: rgb(70, 136, 71);
+}
+
+.aaalert.aainfo .aainner {
+  border: 1px solid rgb(188, 232, 241);
+  background-color: rgb(217, 237, 247);
+}
+
+.aaalert.aainfo .aainner, .aaalert.aainfo .aaclose {
+  color: rgb(58, 135, 173);
+}
+
+.aaalert.aawarning .aainner {
+  border: 1px solid rgb(251, 238, 213);
+  background-color: rgb(252, 248, 227);
+}
+
+.aaalert.aawarning .aainner, .aaalert.aawarning .aaclose {
+  color: rgb(192, 152, 83);
+}
+
+@keyframes dismiss {
+  0% {
+    opacity: 1;
+  }
+  90%, 100% {
+    opacity: 0;
+    font-size: 0.1px;
+    transform: scale(0);
   }
 }
 
-.ExtendedBBCode-spoiler {
-  border: 1px solid var(--muted-color);
-  border-radius: var(--border-radius, 4px);
-  margin: 0.75em 0;
-
-  > summary {
-    padding: 0.55em 0.8em;
-    font-weight: 600;
-    cursor: pointer;
-    overflow-wrap: anywhere;
+@keyframes hide {
+  100% {
+    height: 0;
+    width: 0;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    border: 0;
   }
 }
 
-.ExtendedBBCode-spoilerContent {
-  padding: 0.55em 0.8em;
-  border-top: 1px solid var(--muted-color);
-  overflow-wrap: anywhere;
+// Another variant from: http://www.cssportal.com/blog/css-notification-boxes/
 
-  > :last-child { margin-bottom: 0; }
+// Flarum 2 ships Font Awesome 7 instead of the old .fa() Less mixin.
+.legacy-alert-icon() {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Free'));
+  font-size: inherit;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 900;
+  text-rendering: auto;
+  line-height: 1;
 }
 
-.ExtendedBBCode-alert {
-  margin: 0.75em 0;
-  padding: 0.65em 0.9em;
-  border: 1px solid;
-  border-radius: var(--border-radius, 4px);
-  color: #29323b;
-  background-color: #edf1f4;
-  border-color: #bcc7d0;
-  overflow-wrap: anywhere;
-
-  > :last-child { margin-bottom: 0; }
+.bbalert-box {
+  color: #555;
+  border-radius: 10px;
+  font-family: Tahoma, Geneva, Arial, sans-serif;
+  font-size: 14px;
+  padding: 10px 10px 10px 36px;
+  margin: 10px;
 }
 
-.ExtendedBBCode-alert--simple { text-align: center; }
-.ExtendedBBCode-alert--boxed { border-inline-start-width: 4px; }
-
-.ExtendedBBCode-alert--notice {
-  color: #174979;
-  background-color: #e7f2ff;
-  border-color: #80b3db;
+.bbalert-box span {
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
-.ExtendedBBCode-alert--warning {
-  color: #684100;
-  background-color: #fff2cc;
-  border-color: #d7a747;
+.bberror {
+  background: #ffecec no-repeat 10px 50%;
+  border: 1px solid #f5aca6;
 }
 
-.ExtendedBBCode-alert--success {
-  color: #205936;
-  background-color: #e8f7ed;
-  border-color: #8ac29a;
+.bberror:before {
+  .legacy-alert-icon();
+  content: "\f057";
+  p: 0;
+  left: -5px;
+  padding-right: 10px;
 }
 
-.ExtendedBBCode-alert--error {
-  color: #842b30;
-  background-color: #fce9eb;
-  border-color: #d79097;
+.bbsuccess {
+  background: #e9ffd9 no-repeat 10px 50%;
+  border: 1px solid #a6ca8a;
 }
+
+.bbsuccess:before {
+  .legacy-alert-icon();
+  content: "\f058";
+  top: 0;
+  left: -5px;
+  padding-right: 10px;
+}
+
+.bbwarning {
+  background: #fff8c4 no-repeat 10px 50%;
+  border: 1px solid #f2c779;
+}
+
+.bbwarning:before {
+  .legacy-alert-icon();
+  content: "\f06a";
+  top: 0;
+  left: -5px;
+  padding-right: 10px;
+}
+
+.bbnotice {
+  background: #e3f7fc no-repeat 10px 50%;
+  border: 1px solid #8ed9f6;
+}
+
+.bbnotice:before {
+  .legacy-alert-icon();
+  content: "\f05a";
+  top: 0;
+  left: -5px;
+  padding-right: 10px;
+}
+
+@import 'spoiler.less';

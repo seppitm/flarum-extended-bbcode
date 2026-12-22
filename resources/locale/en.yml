@@ -48,3 +48,11 @@ seppitm-extended-bbcode:
       dwarning: Custom warning (attributes)
       dsuccess: Custom success (attributes)
       derror: Custom error (attributes)
+
+flarumite:
+  spoilers-and-accordions:
+    forum:
+      post:
+        spoiler:
+          closed: Click to reveal
+          open: Click to hide

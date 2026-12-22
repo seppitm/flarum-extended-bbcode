@@ -48,3 +48,11 @@ seppitm-extended-bbcode:
       dwarning: Individuelle Warnung (Attribute)
       dsuccess: Individueller Erfolgshinweis (Attribute)
       derror: Individuelle Fehlermeldung (Attribute)
+
+flarumite:
+  spoilers-and-accordions:
+    forum:
+      post:
+        spoiler:
+          closed: 'Klicke, um zu zeigen'
+          open: 'Klicke, um zu verstecken'
