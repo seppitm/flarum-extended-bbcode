@@ -73,4 +73,12 @@ php tests/formatter.php /path/to/flarum/vendor/autoload.php
 
 ## Credits
 
-The legacy syntax and styling come from BBCode Alerts by RameshDADA, BBExtend by DefenderVex, and Simple Spoilers by Flarumite. Their original MIT license notices are retained in `LICENSE`. The original styles use Flarum 2's theme variables and Font Awesome when necessary.
+The legacy syntax and styling come from these three MIT-licensed extensions:
+
+- [BBCode Alerts](https://github.com/ramesh-dada/bbcode-alerts) by RameshDADA.
+- [BBExtend](https://packagist.org/packages/defendervex/bbextend) by DefenderVex.
+- [Simple Spoilers](https://packagist.org/packages/flarumite/simple-spoilers) by Flarumite.
+
+BBCode Alerts attributes its CSS to [Pure HTML + CSS alerts with dismiss](https://codepen.io/rlemon/pen/vmIlC) by rlemon (MIT) and the [CSS Notification Boxes tutorial](https://www.cssportal.com/blog/css-notification-boxes/) by CSSPortal. German spoiler captions come from [Flarum German](https://github.com/flarum-lang/german) (MIT).
+
+The MIT copyright and permission notices are retained in `LICENSE`. The original styles use Flarum 2's theme variables and Font Awesome when necessary.
