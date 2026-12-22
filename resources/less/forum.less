@@ -1,0 +1,86 @@
+.ExtendedBBCode-alignRight {
+  text-align: right;
+}
+
+.ExtendedBBCode-justify {
+  text-align: justify;
+}
+
+.ExtendedBBCode-rule {
+  border: 0;
+  border-top: 1px solid var(--muted-color);
+  margin: 1em 0;
+}
+
+.ExtendedBBCode-document {
+  margin: 0.75em 0;
+
+  a {
+    display: inline-block;
+    padding: 0.35em 0.65em;
+    border: 1px solid currentColor;
+    border-radius: var(--border-radius, 4px);
+    overflow-wrap: anywhere;
+  }
+}
+
+.ExtendedBBCode-spoiler {
+  border: 1px solid var(--muted-color);
+  border-radius: var(--border-radius, 4px);
+  margin: 0.75em 0;
+
+  > summary {
+    padding: 0.55em 0.8em;
+    font-weight: 600;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+  }
+}
+
+.ExtendedBBCode-spoilerContent {
+  padding: 0.55em 0.8em;
+  border-top: 1px solid var(--muted-color);
+  overflow-wrap: anywhere;
+
+  > :last-child { margin-bottom: 0; }
+}
+
+.ExtendedBBCode-alert {
+  margin: 0.75em 0;
+  padding: 0.65em 0.9em;
+  border: 1px solid;
+  border-radius: var(--border-radius, 4px);
+  color: #29323b;
+  background-color: #edf1f4;
+  border-color: #bcc7d0;
+  overflow-wrap: anywhere;
+
+  > :last-child { margin-bottom: 0; }
+}
+
+.ExtendedBBCode-alert--simple { text-align: center; }
+.ExtendedBBCode-alert--boxed { border-inline-start-width: 4px; }
+
+.ExtendedBBCode-alert--notice {
+  color: #174979;
+  background-color: #e7f2ff;
+  border-color: #80b3db;
+}
+
+.ExtendedBBCode-alert--warning {
+  color: #684100;
+  background-color: #fff2cc;
+  border-color: #d7a747;
+}
+
+.ExtendedBBCode-alert--success {
+  color: #205936;
+  background-color: #e8f7ed;
+  border-color: #8ac29a;
+}
+
+.ExtendedBBCode-alert--error {
+  color: #842b30;
+  background-color: #fce9eb;
+  border-color: #d79097;
+}

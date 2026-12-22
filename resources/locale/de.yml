@@ -1,0 +1,50 @@
+seppitm-extended-bbcode:
+  admin:
+    sections:
+      formatting:
+        label: Formatierungsbuttons
+        description: Jeder Schalter steuert ausschließlich den Button im Editor. Alle BBCodes funktionieren weiterhin in Beiträgen. Vorhandene gleichwertige Editor-Buttons werden nicht doppelt angezeigt.
+      alerts:
+        label: Hinweis- und Warnboxen
+        description: Die üblichen Hinweisvarianten sind standardmäßig aktiviert. Wähle die Buttons aus, die Autoren zur Verfügung stehen sollen.
+      legacy:
+        label: Alternative Hinweisboxen
+        description: Alle bisherigen Hinweisvarianten und benutzerdefinierten Farben werden weiterhin unterstützt. Aktiviere die zusätzlichen Buttons bei Bedarf.
+      native:
+        label: Standardformatierungen als Ersatz
+        description: Diese optionalen BBCode-Buttons erscheinen nur, wenn der aktuelle Editor die entsprechende Formatierung nicht bereits anbietet.
+  lib:
+    codes:
+      u: Unterstreichen
+      center: Zentrieren
+      right: Rechtsbündig
+      justify: Blocksatz
+      indent: Einrücken
+      size: Schriftgröße
+      color: Schriftfarbe
+      gdoc: Google-Docs-Link
+      hr: Horizontale Trennlinie
+      spoiler: Aufklappbarer Spoiler
+      b: Fett
+      i: Kursiv
+      s: Durchstreichen
+      code: Code
+      quote: Zitat
+      abasic: Neutrale Hinweisbox
+      bnotice: Hinweis
+      bwarning: Warnung
+      bsuccess: Erfolg
+      berror: Fehler
+      ainfo: Einfache Information
+      awarning: Einfache Warnung
+      asuccess: Einfacher Erfolgshinweis
+      acustom: Individuelle einfache Hinweisbox
+      bcustom: Individuelle Titelbox
+      cnotice: Individueller Hinweis (Kommaformat)
+      cwarning: Individuelle Warnung (Kommaformat)
+      csuccess: Individueller Erfolgshinweis (Kommaformat)
+      cerror: Individuelle Fehlermeldung (Kommaformat)
+      dnotice: Individueller Hinweis (Attribute)
+      dwarning: Individuelle Warnung (Attribute)
+      dsuccess: Individueller Erfolgshinweis (Attribute)
+      derror: Individuelle Fehlermeldung (Attribute)

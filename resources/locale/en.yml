@@ -1,0 +1,50 @@
+seppitm-extended-bbcode:
+  admin:
+    sections:
+      formatting:
+        label: Formatting buttons
+        description: Each switch controls the visibility of the composer button. All BBCode tags continue to work in posts. An equivalent built-in editor button is never duplicated.
+      alerts:
+        label: Alert buttons
+        description: Standard alert styles are enabled by default. Choose which buttons are available to authors.
+      legacy:
+        label: Alternative alert buttons
+        description: All legacy alert styles and custom color formats remain supported. Enable these buttons if authors need additional variants.
+      native:
+        label: Built-in formatting fallbacks
+        description: These optional BBCode buttons appear only when the current editor does not already provide the same formatting action.
+  lib:
+    codes:
+      u: Underline
+      center: Align center
+      right: Align right
+      justify: Justify text
+      indent: Indent
+      size: Text size
+      color: Text color
+      gdoc: Google Docs link
+      hr: Horizontal rule
+      spoiler: Collapsible spoiler
+      b: Bold
+      i: Italic
+      s: Strikethrough
+      code: Code
+      quote: Quote
+      abasic: Basic alert
+      bnotice: Notice
+      bwarning: Warning
+      bsuccess: Success
+      berror: Error
+      ainfo: Simple information
+      awarning: Simple warning
+      asuccess: Simple success
+      acustom: Custom simple alert
+      bcustom: Custom title alert
+      cnotice: Custom notice (comma format)
+      cwarning: Custom warning (comma format)
+      csuccess: Custom success (comma format)
+      cerror: Custom error (comma format)
+      dnotice: Custom notice (attributes)
+      dwarning: Custom warning (attributes)
+      dsuccess: Custom success (attributes)
+      derror: Custom error (attributes)

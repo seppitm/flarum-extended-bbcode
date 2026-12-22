@@ -1,0 +1,38 @@
+{
+    "name": "seppitm/flarum-extended-bbcode",
+    "description": "Extended BBCode formatting, alerts and spoilers with individually configurable composer buttons.",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "keywords": ["flarum", "bbcode", "formatter", "spoiler", "alerts"],
+    "require": {
+        "php": "^8.3",
+        "flarum/core": "^2.1",
+        "flarum/bbcode": "^2.1"
+    },
+    "conflict": {
+        "defendervex/bbextend": "*",
+        "flarumite/simple-spoilers": "*",
+        "ramesh-dada/bbcode-alerts": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Seppitm\\ExtendedBBCode\\": "src/"
+        }
+    },
+    "support": {
+        "issues": "https://github.com/seppitm/flarum-extended-bbcode/issues",
+        "source": "https://github.com/seppitm/flarum-extended-bbcode"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Extended BBCode",
+            "category": "formatting",
+            "icon": {
+                "name": "fas fa-code",
+                "backgroundColor": "#28465e",
+                "color": "#ffffff"
+            },
+            "optional-dependencies": ["flarum/markdown", "fof/rich-text"]
+        }
+    }
+}
